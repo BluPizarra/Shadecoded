@@ -1,12 +1,12 @@
 # Shadecoded — Your shade, but make it perfect.
 
-[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20Shadecoded-404258?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/Shadecoded/)
-[![HTML5](https://img.shields.io/badge/HTML5-474E68?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-50577A?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-6B728E?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![UI/UX Design](https://img.shields.io/badge/UI%2FUX-Design%20Prototype-404258?style=for-the-badge)](https://github.com/BluPizarra/Shadecoded)
-[![License: MIT](https://img.shields.io/badge/License-MIT-474E68?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![Academic](https://img.shields.io/badge/APC-USERDES%20Final%20Project-50577A?style=for-the-badge)](https://www.apc.edu.ph/)
+[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20Shadecoded-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/Shadecoded/)
+[![HTML5](https://img.shields.io/badge/HTML5-141414?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-242424?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![UI/UX Design](https://img.shields.io/badge/UI%2FUX-Design%20Prototype-000000?style=for-the-badge)](https://github.com/BluPizarra/Shadecoded)
+[![License: MIT](https://img.shields.io/badge/License-MIT-141414?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![Academic](https://img.shields.io/badge/APC-USERDES%20Final%20Project-242424?style=for-the-badge)](https://www.apc.edu.ph/)
 
 > **Live Website**: **[https://blupizarra.github.io/Shadecoded/](https://blupizarra.github.io/Shadecoded/)**
 
